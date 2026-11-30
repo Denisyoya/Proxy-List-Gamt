@@ -4475,3 +4475,4 @@ mixed Hungvip69/free-proxy-list/main/proxies/all.txt
 # @ anton-zherebkin/pulse-proxy-checker 2026-11-28
 # @ The-Web-Scraping-Insider/web-scraping-expert-amas 2026-11-28
 # @ Sign-Function/Vpn-Gate 2026-11-28
+# @ tessdev1337/cutekit-proxy 2026-11-29

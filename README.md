@@ -30,25 +30,25 @@ expires on its own.
 
 <!-- stats:start -->
 
-Last run: `2026-11-29 21:03:36 UTC`
+Last run: `2026-11-30 02:34:53 UTC`
 
 | Metric | Value |
 | --- | --- |
-| Live proxies | **489** |
-| HTTP | 226 |
-| HTTPS (verified TLS tunnel) | 48 |
-| SOCKS4 | 123 |
+| Live proxies | **1,109** |
+| HTTP | 862 |
+| HTTPS (verified TLS tunnel) | 44 |
+| SOCKS4 | 110 |
 | SOCKS5 | 130 |
-| Passed every check (stable) | 489 |
-| Median latency | 1779 ms |
-| Fastest | 469 ms |
-| Under 1 second | 59 |
+| Passed every check (stable) | 1,109 |
+| Median latency | 1276 ms |
+| Fastest | 250 ms |
+| Under 1 second | 337 |
 | Sources registered | 844 (589 curated + 255 discovered) |
-| Sources that delivered proxies | 489 |
-| Candidates scraped | 1,671,862 |
-| Reachable on TCP | 16,275 |
+| Sources that delivered proxies | 535 |
+| Candidates scraped | 1,687,415 |
+| Reachable on TCP | 14,585 |
 | Validation rounds | 2 (first pass + 1 confirmation) |
-| Runtime | 213s |
+| Runtime | 212s |
 
 <!-- stats:end -->
 
@@ -115,7 +115,7 @@ is known to work.
 
 <!-- raw-stats:start -->
 
-Last scrape: `2026-11-29 16:09:14 UTC` - **no validation**, published as scraped
+Last scrape: `2026-11-29 22:41:18 UTC` - **no validation**, published as scraped
 
 | Metric | Value |
 | --- | --- |
@@ -128,10 +128,10 @@ Last scrape: `2026-11-29 16:09:14 UTC` - **no validation**, published as scraped
 | Seen in more than one scrape run | 10,000 |
 | Sources registered | 844 (589 curated + 255 discovered) |
 | Sources that delivered proxies | 524 |
-| Candidates scraped this run | 1,687,685 |
+| Candidates scraped this run | 1,684,544 |
 | Raw pool size (accumulated) | 250,000 |
 | Raw pool TTL | 6.0 h |
-| Scrape time | 50s |
+| Scrape time | 51s |
 
 <!-- raw-stats:end -->
 
@@ -474,6 +474,6 @@ Released under the [MIT License](LICENSE).
 
 Community channel: https://whatsapp.com/channel/0029VbC6a5C7oQhUeajM3q1i
 
-Script by Gametturxux. Automated build refreshed at 2026-11-29 21:03:36 UTC.
+Script by Gametturxux. Automated build refreshed at 2026-11-30 02:34:53 UTC.
 
 <!-- footer:end -->
