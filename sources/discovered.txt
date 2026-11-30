@@ -4476,3 +4476,4 @@ mixed Hungvip69/free-proxy-list/main/proxies/all.txt
 # @ The-Web-Scraping-Insider/web-scraping-expert-amas 2026-11-28
 # @ Sign-Function/Vpn-Gate 2026-11-28
 # @ tessdev1337/cutekit-proxy 2026-11-29
+# @ jin-ting2520/proxy-pool-platform 2026-11-30
