@@ -4477,3 +4477,5 @@ mixed Hungvip69/free-proxy-list/main/proxies/all.txt
 # @ Sign-Function/Vpn-Gate 2026-11-28
 # @ tessdev1337/cutekit-proxy 2026-11-29
 # @ jin-ting2520/proxy-pool-platform 2026-11-30
+# @ ManyFoldsPaper/effectcraft-proxies 2026-12-01
+# @ LeistDev/ONE-VPN 2026-12-01
