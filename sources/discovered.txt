@@ -4492,3 +4492,10 @@ mixed battleace12-collab/free-proxy-sources/main/proxies.txt
 # @ Nokmatt/Phyrexian-Duplicator 2026-12-04
 # @ AixLnyt/8591-view-booster 2026-12-03
 # @ tolya11137492374/HAZY-VPN 2026-12-01
+# @ paidtrickbyrizwan-sudo/free-proxy-list 2026-12-04
+http paidtrickbyrizwan-sudo/free-proxy-list/main/proxies/http.txt
+http paidtrickbyrizwan-sudo/free-proxy-list/main/proxies/https.txt
+socks4 paidtrickbyrizwan-sudo/free-proxy-list/main/proxies/socks4.txt
+socks5 paidtrickbyrizwan-sudo/free-proxy-list/main/proxies/socks5.txt
+mixed paidtrickbyrizwan-sudo/free-proxy-list/main/proxies/all.txt
+# @ ooyyh/proxy_sum_workers 2026-12-04

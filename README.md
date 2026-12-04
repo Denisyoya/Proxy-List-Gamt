@@ -30,25 +30,25 @@ expires on its own.
 
 <!-- stats:start -->
 
-Last run: `2026-12-04 09:12:43 UTC`
+Last run: `2026-12-04 17:57:27 UTC`
 
 | Metric | Value |
 | --- | --- |
-| Live proxies | **1,027** |
-| HTTP | 841 |
-| HTTPS (verified TLS tunnel) | 38 |
-| SOCKS4 | 72 |
-| SOCKS5 | 108 |
-| Passed every check (stable) | 1,027 |
-| Median latency | 1530 ms |
-| Fastest | 442 ms |
-| Under 1 second | 178 |
-| Sources registered | 848 (589 curated + 259 discovered) |
-| Sources that delivered proxies | 546 |
-| Candidates scraped | 1,691,078 |
-| Reachable on TCP | 14,875 |
+| Live proxies | **1,581** |
+| HTTP | 1,355 |
+| HTTPS (verified TLS tunnel) | 36 |
+| SOCKS4 | 84 |
+| SOCKS5 | 137 |
+| Passed every check (stable) | 1,581 |
+| Median latency | 1088 ms |
+| Fastest | 511 ms |
+| Under 1 second | 759 |
+| Sources registered | 853 (589 curated + 264 discovered) |
+| Sources that delivered proxies | 536 |
+| Candidates scraped | 1,692,905 |
+| Reachable on TCP | 15,210 |
 | Validation rounds | 2 (first pass + 1 confirmation) |
-| Runtime | 202s |
+| Runtime | 203s |
 
 <!-- stats:end -->
 
@@ -115,23 +115,23 @@ is known to work.
 
 <!-- raw-stats:start -->
 
-Last scrape: `2026-12-03 19:59:59 UTC` - **no validation**, published as scraped
+Last scrape: `2026-12-04 10:13:54 UTC` - **no validation**, published as scraped
 
 | Metric | Value |
 | --- | --- |
 | Raw proxies published | **10,000** |
 | Unique endpoints | 10,000 |
 | HTTP | 10,000 |
-| SOCKS4 | 9,997 |
+| SOCKS4 | 9,996 |
 | SOCKS5 | 10,000 |
 | Protocol not stated by any source | 0 |
 | Seen in more than one scrape run | 10,000 |
-| Sources registered | 847 (589 curated + 258 discovered) |
-| Sources that delivered proxies | 511 |
-| Candidates scraped this run | 1,691,482 |
+| Sources registered | 848 (589 curated + 259 discovered) |
+| Sources that delivered proxies | 554 |
+| Candidates scraped this run | 1,691,940 |
 | Raw pool size (accumulated) | 250,000 |
 | Raw pool TTL | 6.0 h |
-| Scrape time | 59s |
+| Scrape time | 51s |
 
 <!-- raw-stats:end -->
 
@@ -474,6 +474,6 @@ Released under the [MIT License](LICENSE).
 
 Community channel: https://whatsapp.com/channel/0029VbC6a5C7oQhUeajM3q1i
 
-Script by Gametturxux. Automated build refreshed at 2026-12-04 09:12:43 UTC.
+Script by Gametturxux. Automated build refreshed at 2026-12-04 17:57:27 UTC.
 
 <!-- footer:end -->
