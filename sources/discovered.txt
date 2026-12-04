@@ -762,10 +762,6 @@ socks5 komutan234/Proxy-List-Free/main/proxies/socks5.txt
 # @ kkk-bot/HowToGetAlong 2026-10-07
 # @ kingc0000/easy-llm-proxy 2026-10-07
 # @ kevinriverrrr-sudo/auto-proxies 2026-10-07
-http kevinriverrrr-sudo/auto-proxies/main/http.txt
-http kevinriverrrr-sudo/auto-proxies/main/https.txt
-socks4 kevinriverrrr-sudo/auto-proxies/main/socks4.txt
-socks5 kevinriverrrr-sudo/auto-proxies/main/socks5.txt
 # @ keronal/trs 2026-10-07
 # @ kenzok8/openwrt-honk 2026-10-07
 # @ kenzok8/openwrt-daede 2026-10-07
@@ -4484,3 +4480,15 @@ http hisigma/proxy-generator/main/resultados/http.txt
 socks4 hisigma/proxy-generator/main/resultados/socks4.txt
 socks5 hisigma/proxy-generator/main/resultados/socks5.txt
 # @ apdesch/remove-silence 2026-12-03
+# @ battleace12-collab/free-proxy-sources 2026-12-04
+http battleace12-collab/free-proxy-sources/main/by-protocol/http.txt
+socks4 battleace12-collab/free-proxy-sources/main/by-protocol/socks4.txt
+socks5 battleace12-collab/free-proxy-sources/main/by-protocol/socks5.txt
+mixed battleace12-collab/free-proxy-sources/main/ping-proxies.txt
+mixed battleace12-collab/free-proxy-sources/main/proxies.txt
+# @ Rostislaw111/proxy-cleaner-extractor 2026-11-30
+# @ zionaube512-sudo/live-vps-proxies 2026-12-04
+# @ alvintierney-ui/ebay-view-bot 2026-12-03
+# @ Nokmatt/Phyrexian-Duplicator 2026-12-04
+# @ AixLnyt/8591-view-booster 2026-12-03
+# @ tolya11137492374/HAZY-VPN 2026-12-01
