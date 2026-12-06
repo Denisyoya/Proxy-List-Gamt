@@ -4501,3 +4501,5 @@ mixed paidtrickbyrizwan-sudo/free-proxy-list/main/proxies/all.txt
 # @ ooyyh/proxy_sum_workers 2026-12-04
 # @ Tallhaa10/Proxy-Finder 2026-12-04
 # @ 0000xFFFF/BulkProxyListChecker 2026-12-05
+# @ smabdulmueid97/proxy-picker 2026-12-06
+# @ aileron-projects/go-httpproxy 2026-12-06

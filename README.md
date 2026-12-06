@@ -30,25 +30,25 @@ expires on its own.
 
 <!-- stats:start -->
 
-Last run: `2026-12-06 03:36:34 UTC`
+Last run: `2026-12-06 12:33:39 UTC`
 
 | Metric | Value |
 | --- | --- |
-| Live proxies | **457** |
-| HTTP | 286 |
-| HTTPS (verified TLS tunnel) | 37 |
-| SOCKS4 | 67 |
-| SOCKS5 | 99 |
-| Passed every check (stable) | 457 |
-| Median latency | 2208 ms |
-| Fastest | 567 ms |
-| Under 1 second | 12 |
+| Live proxies | **920** |
+| HTTP | 762 |
+| HTTPS (verified TLS tunnel) | 32 |
+| SOCKS4 | 60 |
+| SOCKS5 | 94 |
+| Passed every check (stable) | 920 |
+| Median latency | 896 ms |
+| Fastest | 288 ms |
+| Under 1 second | 533 |
 | Sources registered | 853 (589 curated + 264 discovered) |
-| Sources that delivered proxies | 526 |
-| Candidates scraped | 1,703,145 |
-| Reachable on TCP | 15,410 |
+| Sources that delivered proxies | 556 |
+| Candidates scraped | 1,702,541 |
+| Reachable on TCP | 13,989 |
 | Validation rounds | 2 (first pass + 1 confirmation) |
-| Runtime | 188s |
+| Runtime | 193s |
 
 <!-- stats:end -->
 
@@ -115,7 +115,7 @@ is known to work.
 
 <!-- raw-stats:start -->
 
-Last scrape: `2026-12-06 00:39:58 UTC` - **no validation**, published as scraped
+Last scrape: `2026-12-06 08:14:54 UTC` - **no validation**, published as scraped
 
 | Metric | Value |
 | --- | --- |
@@ -127,11 +127,11 @@ Last scrape: `2026-12-06 00:39:58 UTC` - **no validation**, published as scraped
 | Protocol not stated by any source | 0 |
 | Seen in more than one scrape run | 10,000 |
 | Sources registered | 853 (589 curated + 264 discovered) |
-| Sources that delivered proxies | 540 |
-| Candidates scraped this run | 1,702,947 |
+| Sources that delivered proxies | 464 |
+| Candidates scraped this run | 1,539,245 |
 | Raw pool size (accumulated) | 250,000 |
 | Raw pool TTL | 6.0 h |
-| Scrape time | 57s |
+| Scrape time | 67s |
 
 <!-- raw-stats:end -->
 
@@ -474,6 +474,6 @@ Released under the [MIT License](LICENSE).
 
 Community channel: https://whatsapp.com/channel/0029VbC6a5C7oQhUeajM3q1i
 
-Script by Gametturxux. Automated build refreshed at 2026-12-06 03:36:34 UTC.
+Script by Gametturxux. Automated build refreshed at 2026-12-06 12:33:39 UTC.
 
 <!-- footer:end -->
