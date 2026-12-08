@@ -4503,3 +4503,5 @@ mixed paidtrickbyrizwan-sudo/free-proxy-list/main/proxies/all.txt
 # @ 0000xFFFF/BulkProxyListChecker 2026-12-05
 # @ smabdulmueid97/proxy-picker 2026-12-06
 # @ aileron-projects/go-httpproxy 2026-12-06
+# @ TamePoolProvide30/ss-iptv 2026-12-07
+# @ ReutMC/RyVPN 2026-12-07
