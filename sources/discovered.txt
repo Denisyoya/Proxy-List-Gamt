@@ -4505,3 +4505,4 @@ mixed paidtrickbyrizwan-sudo/free-proxy-list/main/proxies/all.txt
 # @ aileron-projects/go-httpproxy 2026-12-06
 # @ TamePoolProvide30/ss-iptv 2026-12-07
 # @ ReutMC/RyVPN 2026-12-07
+# @ rankarrowconcentrate/iproyal-free-proxy 2026-12-08
