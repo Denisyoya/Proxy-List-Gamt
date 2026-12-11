@@ -4508,3 +4508,5 @@ mixed paidtrickbyrizwan-sudo/free-proxy-list/main/proxies/all.txt
 # @ rankarrowconcentrate/iproyal-free-proxy 2026-12-08
 # @ nbox/ProxyList 2026-12-09
 # @ rokokol/ski-vpn 2026-12-09
+# @ iw4p/proxy-scraper 2026-12-10
+# @ Terzi37-dotcom/ss-iptv-desktop-utility 2026-12-10
