@@ -4511,3 +4511,5 @@ mixed paidtrickbyrizwan-sudo/free-proxy-list/main/proxies/all.txt
 # @ iw4p/proxy-scraper 2026-12-10
 # @ Terzi37-dotcom/ss-iptv-desktop-utility 2026-12-10
 # @ ZombieSwordHeal/Monitor-Refresh-Rate-Overclock 2026-12-11
+# @ ogpourya/proxies 2026-12-11
+# @ BlazeAuraX/iGGAdPopupBlock 2026-12-11
