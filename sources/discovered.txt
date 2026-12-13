@@ -4514,3 +4514,4 @@ mixed paidtrickbyrizwan-sudo/free-proxy-list/main/proxies/all.txt
 # @ ogpourya/proxies 2026-12-11
 # @ BlazeAuraX/iGGAdPopupBlock 2026-12-11
 # @ zxibizz/proxy-pool 2026-12-12
+# @ alanlin8901/proxy-rotator 2026-12-13
