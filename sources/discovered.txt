@@ -4513,3 +4513,4 @@ mixed paidtrickbyrizwan-sudo/free-proxy-list/main/proxies/all.txt
 # @ ZombieSwordHeal/Monitor-Refresh-Rate-Overclock 2026-12-11
 # @ ogpourya/proxies 2026-12-11
 # @ BlazeAuraX/iGGAdPopupBlock 2026-12-11
+# @ zxibizz/proxy-pool 2026-12-12
