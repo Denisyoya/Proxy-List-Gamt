@@ -4517,3 +4517,11 @@ mixed paidtrickbyrizwan-sudo/free-proxy-list/main/proxies/all.txt
 # @ alanlin8901/proxy-rotator 2026-12-13
 # @ proxyproinsight/omeganexus-proxy-checker 2026-12-14
 # @ proxyboxmcp/proxybox-mcp 2026-12-14
+# @ proxy-monster/free-proxy-list 2026-12-15
+mixed proxy-monster/free-proxy-list/main/all.txt
+http proxy-monster/free-proxy-list/main/protocols/http.txt
+http proxy-monster/free-proxy-list/main/protocols/https.txt
+socks4 proxy-monster/free-proxy-list/main/protocols/socks4.txt
+socks5 proxy-monster/free-proxy-list/main/protocols/socks5.txt
+# @ EPODONIOSz/YUEL 2026-12-15
+# @ devMohamedA1i/net-load-balancer 2026-12-15
