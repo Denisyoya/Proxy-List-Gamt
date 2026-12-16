@@ -4525,3 +4525,6 @@ socks4 proxy-monster/free-proxy-list/main/protocols/socks4.txt
 socks5 proxy-monster/free-proxy-list/main/protocols/socks5.txt
 # @ EPODONIOSz/YUEL 2026-12-15
 # @ devMohamedA1i/net-load-balancer 2026-12-15
+# @ joe-shenouda/proxy-scraper 2026-12-16
+# @ devMohamedA1i/net-reverse-proxy 2026-12-15
+# @ katei32/LambdaAttackPlus 2026-12-13
