@@ -30,25 +30,25 @@ expires on its own.
 
 <!-- stats:start -->
 
-Last run: `2026-12-16 07:57:12 UTC`
+Last run: `2026-12-16 18:32:12 UTC`
 
 | Metric | Value |
 | --- | --- |
-| Live proxies | **1,160** |
-| HTTP | 901 |
-| HTTPS (verified TLS tunnel) | 35 |
-| SOCKS4 | 73 |
-| SOCKS5 | 182 |
-| Passed every check (stable) | 1,160 |
-| Median latency | 2030 ms |
-| Fastest | 242 ms |
-| Under 1 second | 205 |
-| Sources registered | 858 (589 curated + 269 discovered) |
-| Sources that delivered proxies | 543 |
-| Candidates scraped | 1,740,686 |
-| Reachable on TCP | 15,040 |
+| Live proxies | **841** |
+| HTTP | 488 |
+| HTTPS (verified TLS tunnel) | 32 |
+| SOCKS4 | 77 |
+| SOCKS5 | 273 |
+| Passed every check (stable) | 841 |
+| Median latency | 2040 ms |
+| Fastest | 490 ms |
+| Under 1 second | 142 |
+| Sources registered | 863 (589 curated + 274 discovered) |
+| Sources that delivered proxies | 523 |
+| Candidates scraped | 1,728,343 |
+| Reachable on TCP | 16,398 |
 | Validation rounds | 2 (first pass + 1 confirmation) |
-| Runtime | 284s |
+| Runtime | 280s |
 
 <!-- stats:end -->
 
@@ -115,7 +115,7 @@ is known to work.
 
 <!-- raw-stats:start -->
 
-Last scrape: `2026-12-16 03:58:03 UTC` - **no validation**, published as scraped
+Last scrape: `2026-12-16 15:18:22 UTC` - **no validation**, published as scraped
 
 | Metric | Value |
 | --- | --- |
@@ -127,11 +127,11 @@ Last scrape: `2026-12-16 03:58:03 UTC` - **no validation**, published as scraped
 | Protocol not stated by any source | 0 |
 | Seen in more than one scrape run | 10,000 |
 | Sources registered | 858 (589 curated + 269 discovered) |
-| Sources that delivered proxies | 532 |
-| Candidates scraped this run | 1,741,140 |
+| Sources that delivered proxies | 547 |
+| Candidates scraped this run | 1,742,503 |
 | Raw pool size (accumulated) | 250,000 |
 | Raw pool TTL | 6.0 h |
-| Scrape time | 81s |
+| Scrape time | 139s |
 
 <!-- raw-stats:end -->
 
@@ -474,6 +474,6 @@ Released under the [MIT License](LICENSE).
 
 Community channel: https://whatsapp.com/channel/0029VbC6a5C7oQhUeajM3q1i
 
-Script by Gametturxux. Automated build refreshed at 2026-12-16 07:57:12 UTC.
+Script by Gametturxux. Automated build refreshed at 2026-12-16 18:32:12 UTC.
 
 <!-- footer:end -->
