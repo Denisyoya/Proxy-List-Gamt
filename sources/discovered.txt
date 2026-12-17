@@ -4425,7 +4425,6 @@ http lalipa2003-arch/FreeProxies/main/http/ezmqc739b4b60.log.txt
 http lalipa2003-arch/FreeProxies/main/http/gucume41e19b2.log.txt
 http lalipa2003-arch/FreeProxies/main/http/jsudhshd82.log.txt
 # @ acidvegas/proxytools 2026-11-23
-mixed acidvegas/proxytools/master/proxy_sources.txt
 # @ oxylabs/socks5-udp-golang 2026-11-24
 # @ z6sGD/SCORS 2026-11-24
 # @ oxylabs/web-scraping-r 2026-11-24
