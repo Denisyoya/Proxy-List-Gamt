@@ -4536,3 +4536,4 @@ mixed ETQWFD/free-proxy-list-zh/main/proxies/all/data.txt
 # @ Darvazeh/darvazeh 2026-12-16
 # @ proxy-monster/proxy-data 2026-12-16
 mixed proxy-monster/proxy-data/main/crypto-proxy-payments.json
+# @ 076one/Proxy-Finder 2026-12-17
