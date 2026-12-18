@@ -4537,3 +4537,4 @@ mixed ETQWFD/free-proxy-list-zh/main/proxies/all/data.txt
 mixed proxy-monster/proxy-data/main/crypto-proxy-payments.json
 # @ 076one/Proxy-Finder 2026-12-17
 # @ proxifly/free-https-proxies 2026-12-17
+# @ lundproxy/high-bandwidth-proxies 2026-12-18
