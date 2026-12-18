@@ -30,25 +30,25 @@ expires on its own.
 
 <!-- stats:start -->
 
-Last run: `2026-12-18 01:40:47 UTC`
+Last run: `2026-12-18 07:12:05 UTC`
 
 | Metric | Value |
 | --- | --- |
-| Live proxies | **3,229** |
-| HTTP | 2,804 |
-| HTTPS (verified TLS tunnel) | 38 |
-| SOCKS4 | 104 |
-| SOCKS5 | 318 |
-| Passed every check (stable) | 3,229 |
-| Median latency | 1268 ms |
-| Fastest | 330 ms |
-| Under 1 second | 385 |
-| Sources registered | 863 (589 curated + 274 discovered) |
-| Sources that delivered proxies | 526 |
-| Candidates scraped | 1,733,533 |
-| Reachable on TCP | 16,282 |
+| Live proxies | **1,217** |
+| HTTP | 722 |
+| HTTPS (verified TLS tunnel) | 36 |
+| SOCKS4 | 118 |
+| SOCKS5 | 374 |
+| Passed every check (stable) | 1,217 |
+| Median latency | 1708 ms |
+| Fastest | 294 ms |
+| Under 1 second | 94 |
+| Sources registered | 862 (589 curated + 273 discovered) |
+| Sources that delivered proxies | 511 |
+| Candidates scraped | 1,733,540 |
+| Reachable on TCP | 16,862 |
 | Validation rounds | 2 (first pass + 1 confirmation) |
-| Runtime | 269s |
+| Runtime | 213s |
 
 <!-- stats:end -->
 
@@ -115,7 +115,7 @@ is known to work.
 
 <!-- raw-stats:start -->
 
-Last scrape: `2026-12-17 23:42:13 UTC` - **no validation**, published as scraped
+Last scrape: `2026-12-18 02:47:47 UTC` - **no validation**, published as scraped
 
 | Metric | Value |
 | --- | --- |
@@ -126,12 +126,12 @@ Last scrape: `2026-12-17 23:42:13 UTC` - **no validation**, published as scraped
 | SOCKS5 | 10,000 |
 | Protocol not stated by any source | 0 |
 | Seen in more than one scrape run | 10,000 |
-| Sources registered | 863 (589 curated + 274 discovered) |
-| Sources that delivered proxies | 544 |
-| Candidates scraped this run | 1,733,685 |
+| Sources registered | 862 (589 curated + 273 discovered) |
+| Sources that delivered proxies | 506 |
+| Candidates scraped this run | 1,733,253 |
 | Raw pool size (accumulated) | 250,000 |
 | Raw pool TTL | 6.0 h |
-| Scrape time | 62s |
+| Scrape time | 81s |
 
 <!-- raw-stats:end -->
 
@@ -474,6 +474,6 @@ Released under the [MIT License](LICENSE).
 
 Community channel: https://whatsapp.com/channel/0029VbC6a5C7oQhUeajM3q1i
 
-Script by Gametturxux. Automated build refreshed at 2026-12-18 01:40:47 UTC.
+Script by Gametturxux. Automated build refreshed at 2026-12-18 07:12:05 UTC.
 
 <!-- footer:end -->
