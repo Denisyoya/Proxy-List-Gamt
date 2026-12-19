@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-18 23:40:32 UTC",
+ "generated_at": "2026-12-19 02:44:42 UTC",
  "raw_published": 10000,
  "raw_endpoints": 10000,
  "raw_http": 10000,
@@ -17,15 +17,15 @@
  "sources_websites": 324,
  "sources_indonesia": 27,
  "sources_discovered": 273,
- "sources_ok": 541,
- "sources_empty": 79,
- "sources_failed": 168,
- "sources_skipped": 74,
- "candidates": 1736547,
- "scrape_seconds": 51,
+ "sources_ok": 534,
+ "sources_empty": 63,
+ "sources_failed": 187,
+ "sources_skipped": 78,
+ "candidates": 1736225,
+ "scrape_seconds": 158,
  "raw_total": 250000,
- "raw_multi_hits": 248225,
- "raw_median_age_seconds": -1,
+ "raw_multi_hits": 249512,
+ "raw_median_age_seconds": -2,
  "raw_ttl_hours": 6.0,
- "runtime_seconds": 62
+ "runtime_seconds": 169
 }
