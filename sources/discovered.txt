@@ -4540,3 +4540,9 @@ mixed proxy-monster/proxy-data/main/crypto-proxy-payments.json
 # @ lundproxy/high-bandwidth-proxies 2026-12-18
 # @ proxmint/pg-proxy-tools 2026-12-19
 # @ proxmint/duckdb-proxy-tools 2026-12-19
+# @ ProxyHatCom/free-proxy-list 2026-12-20
+http ProxyHatCom/free-proxy-list/main/proxies/http.txt
+http ProxyHatCom/free-proxy-list/main/proxies/https.txt
+socks4 ProxyHatCom/free-proxy-list/main/proxies/socks4.txt
+socks5 ProxyHatCom/free-proxy-list/main/proxies/socks5.txt
+mixed ProxyHatCom/free-proxy-list/main/proxies/all.txt
