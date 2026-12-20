@@ -30,25 +30,25 @@ expires on its own.
 
 <!-- stats:start -->
 
-Last run: `2026-12-19 23:10:03 UTC`
+Last run: `2026-12-20 01:53:38 UTC`
 
 | Metric | Value |
 | --- | --- |
-| Live proxies | **1,080** |
-| HTTP | 621 |
-| HTTPS (verified TLS tunnel) | 37 |
-| SOCKS4 | 117 |
-| SOCKS5 | 339 |
-| Passed every check (stable) | 1,080 |
-| Median latency | 2444 ms |
-| Fastest | 428 ms |
-| Under 1 second | 64 |
+| Live proxies | **1,467** |
+| HTTP | 1,076 |
+| HTTPS (verified TLS tunnel) | 39 |
+| SOCKS4 | 78 |
+| SOCKS5 | 309 |
+| Passed every check (stable) | 1,467 |
+| Median latency | 2540 ms |
+| Fastest | 336 ms |
+| Under 1 second | 237 |
 | Sources registered | 862 (589 curated + 273 discovered) |
-| Sources that delivered proxies | 453 |
-| Candidates scraped | 1,723,961 |
-| Reachable on TCP | 16,671 |
+| Sources that delivered proxies | 524 |
+| Candidates scraped | 1,740,686 |
+| Reachable on TCP | 14,691 |
 | Validation rounds | 2 (first pass + 1 confirmation) |
-| Runtime | 203s |
+| Runtime | 209s |
 
 <!-- stats:end -->
 
@@ -115,7 +115,7 @@ is known to work.
 
 <!-- raw-stats:start -->
 
-Last scrape: `2026-12-19 21:55:47 UTC` - **no validation**, published as scraped
+Last scrape: `2026-12-20 00:36:17 UTC` - **no validation**, published as scraped
 
 | Metric | Value |
 | --- | --- |
@@ -126,12 +126,12 @@ Last scrape: `2026-12-19 21:55:47 UTC` - **no validation**, published as scraped
 | SOCKS5 | 10,000 |
 | Protocol not stated by any source | 0 |
 | Seen in more than one scrape run | 10,000 |
-| Sources registered | 858 (589 curated + 269 discovered) |
-| Sources that delivered proxies | 449 |
-| Candidates scraped this run | 1,724,269 |
+| Sources registered | 862 (589 curated + 273 discovered) |
+| Sources that delivered proxies | 494 |
+| Candidates scraped this run | 1,741,064 |
 | Raw pool size (accumulated) | 250,000 |
 | Raw pool TTL | 6.0 h |
-| Scrape time | 56s |
+| Scrape time | 118s |
 
 <!-- raw-stats:end -->
 
@@ -474,6 +474,6 @@ Released under the [MIT License](LICENSE).
 
 Community channel: https://whatsapp.com/channel/0029VbC6a5C7oQhUeajM3q1i
 
-Script by Gametturxux. Automated build refreshed at 2026-12-19 23:10:03 UTC.
+Script by Gametturxux. Automated build refreshed at 2026-12-20 01:53:38 UTC.
 
 <!-- footer:end -->
