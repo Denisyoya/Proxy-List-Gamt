@@ -920,8 +920,6 @@ http databay-labs/free-proxy-list/master/https.txt
 socks4 databay-labs/free-proxy-list/master/socks4.txt
 socks5 databay-labs/free-proxy-list/master/socks5.txt
 # @ daisymashiro/proxy-free 2026-10-07
-mixed daisymashiro/proxy-free/main/proxy_alive.txt
-mixed daisymashiro/proxy-free/main/proxy_health.txt
 # @ daac-solo/social-observer 2026-10-07
 # @ cyh051120-oss/medical-navigation 2026-10-07
 # @ cpufreestyle/fleet-kit 2026-10-07
@@ -977,14 +975,8 @@ mixed azestkingscrown/Free_Proxy_List/main/working_proxies.txt
 # @ asim4998/proxybrowser-list 2026-10-07
 # @ asifshaikhtsn/shaikh 2026-10-07
 # @ asifshaikhtsn/habibi-boost-socks5-3 2026-10-07
-mixed asifshaikhtsn/habibi-boost-socks5-3/master/data/all_proxies.json
-mixed asifshaikhtsn/habibi-boost-socks5-3/master/data/live_proxies.json
 # @ asifshaikhtsn/habibi-boost-socks5-2 2026-10-07
-mixed asifshaikhtsn/habibi-boost-socks5-2/master/data/all_proxies.json
-mixed asifshaikhtsn/habibi-boost-socks5-2/master/data/live_proxies.json
 # @ asifshaikhtsn/habibi-boost-socks5-1 2026-10-07
-mixed asifshaikhtsn/habibi-boost-socks5-1/master/data/all_proxies.json
-mixed asifshaikhtsn/habibi-boost-socks5-1/master/data/live_proxies.json
 # @ asifshaikhtsn/habibi 2026-10-07
 # @ asifshaikhtsn/Walla 2026-10-07
 # @ apmengzi/autoclaw-switch 2026-10-07

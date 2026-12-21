@@ -30,25 +30,25 @@ expires on its own.
 
 <!-- stats:start -->
 
-Last run: `2026-12-21 09:52:42 UTC`
+Last run: `2026-12-21 19:35:18 UTC`
 
 | Metric | Value |
 | --- | --- |
-| Live proxies | **4,997** |
-| HTTP | 3,370 |
-| HTTPS (verified TLS tunnel) | 36 |
-| SOCKS4 | 416 |
-| SOCKS5 | 1,207 |
+| Live proxies | **5,550** |
+| HTTP | 3,939 |
+| HTTPS (verified TLS tunnel) | 37 |
+| SOCKS4 | 397 |
+| SOCKS5 | 1,211 |
 | Passed every check (stable) | 0 |
-| Median latency | 4953 ms |
-| Fastest | 384 ms |
-| Under 1 second | 617 |
-| Sources registered | 865 (589 curated + 276 discovered) |
-| Sources that delivered proxies | 527 |
-| Candidates scraped | 1,743,318 |
-| Reachable on TCP | 14,612 |
+| Median latency | 4505 ms |
+| Fastest | 370 ms |
+| Under 1 second | 966 |
+| Sources registered | 857 (589 curated + 268 discovered) |
+| Sources that delivered proxies | 518 |
+| Candidates scraped | 1,744,075 |
+| Reachable on TCP | 15,504 |
 | Validation rounds | 2 (first pass + 1 confirmation) |
-| Runtime | 271s |
+| Runtime | 285s |
 
 <!-- stats:end -->
 
@@ -474,6 +474,6 @@ Released under the [MIT License](LICENSE).
 
 Community channel: https://whatsapp.com/channel/0029VbC6a5C7oQhUeajM3q1i
 
-Script by Gametturxux. Automated build refreshed at 2026-12-21 09:52:42 UTC.
+Script by Gametturxux. Automated build refreshed at 2026-12-21 19:35:18 UTC.
 
 <!-- footer:end -->
