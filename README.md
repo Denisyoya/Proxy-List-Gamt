@@ -30,25 +30,25 @@ expires on its own.
 
 <!-- stats:start -->
 
-Last run: `2026-12-21 02:56:03 UTC`
+Last run: `2026-12-21 09:52:42 UTC`
 
 | Metric | Value |
 | --- | --- |
-| Live proxies | **4,207** |
-| HTTP | 2,704 |
-| HTTPS (verified TLS tunnel) | 50 |
-| SOCKS4 | 337 |
-| SOCKS5 | 1,163 |
+| Live proxies | **4,997** |
+| HTTP | 3,370 |
+| HTTPS (verified TLS tunnel) | 36 |
+| SOCKS4 | 416 |
+| SOCKS5 | 1,207 |
 | Passed every check (stable) | 0 |
-| Median latency | 5760 ms |
-| Fastest | 378 ms |
-| Under 1 second | 700 |
-| Sources registered | 867 (589 curated + 278 discovered) |
-| Sources that delivered proxies | 513 |
-| Candidates scraped | 1,743,004 |
-| Reachable on TCP | 13,925 |
+| Median latency | 4953 ms |
+| Fastest | 384 ms |
+| Under 1 second | 617 |
+| Sources registered | 865 (589 curated + 276 discovered) |
+| Sources that delivered proxies | 527 |
+| Candidates scraped | 1,743,318 |
+| Reachable on TCP | 14,612 |
 | Validation rounds | 2 (first pass + 1 confirmation) |
-| Runtime | 207s |
+| Runtime | 271s |
 
 <!-- stats:end -->
 
@@ -115,7 +115,7 @@ is known to work.
 
 <!-- raw-stats:start -->
 
-Last scrape: `2026-12-21 02:38:19 UTC` - **no validation**, published as scraped
+Last scrape: `2026-12-21 09:42:40 UTC` - **no validation**, published as scraped
 
 | Metric | Value |
 | --- | --- |
@@ -127,11 +127,11 @@ Last scrape: `2026-12-21 02:38:19 UTC` - **no validation**, published as scraped
 | Protocol not stated by any source | 0 |
 | Seen in more than one scrape run | 10,000 |
 | Sources registered | 867 (589 curated + 278 discovered) |
-| Sources that delivered proxies | 412 |
-| Candidates scraped this run | 1,724,544 |
+| Sources that delivered proxies | 425 |
+| Candidates scraped this run | 1,726,347 |
 | Raw pool size (accumulated) | 250,000 |
 | Raw pool TTL | 6.0 h |
-| Scrape time | 65s |
+| Scrape time | 99s |
 
 <!-- raw-stats:end -->
 
@@ -474,6 +474,6 @@ Released under the [MIT License](LICENSE).
 
 Community channel: https://whatsapp.com/channel/0029VbC6a5C7oQhUeajM3q1i
 
-Script by Gametturxux. Automated build refreshed at 2026-12-21 02:56:03 UTC.
+Script by Gametturxux. Automated build refreshed at 2026-12-21 09:52:42 UTC.
 
 <!-- footer:end -->

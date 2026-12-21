@@ -976,8 +976,6 @@ mixed azestkingscrown/Free_Proxy_List/main/working_proxies.txt
 # @ aslan9/pku_quantllm 2026-10-07
 # @ asim4998/proxybrowser-list 2026-10-07
 # @ asifshaikhtsn/shaikh 2026-10-07
-mixed asifshaikhtsn/shaikh/master/data/all_proxies.json
-mixed asifshaikhtsn/shaikh/master/data/live_proxies.json
 # @ asifshaikhtsn/habibi-boost-socks5-3 2026-10-07
 mixed asifshaikhtsn/habibi-boost-socks5-3/master/data/all_proxies.json
 mixed asifshaikhtsn/habibi-boost-socks5-3/master/data/live_proxies.json
