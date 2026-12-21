@@ -30,25 +30,25 @@ expires on its own.
 
 <!-- stats:start -->
 
-Last run: `2026-12-20 23:59:46 UTC`
+Last run: `2026-12-21 02:56:03 UTC`
 
 | Metric | Value |
 | --- | --- |
-| Live proxies | **2,961** |
-| HTTP | 1,792 |
-| HTTPS (verified TLS tunnel) | 43 |
-| SOCKS4 | 287 |
-| SOCKS5 | 879 |
+| Live proxies | **4,207** |
+| HTTP | 2,704 |
+| HTTPS (verified TLS tunnel) | 50 |
+| SOCKS4 | 337 |
+| SOCKS5 | 1,163 |
 | Passed every check (stable) | 0 |
-| Median latency | 6702 ms |
-| Fastest | 215 ms |
-| Under 1 second | 262 |
+| Median latency | 5760 ms |
+| Fastest | 378 ms |
+| Under 1 second | 700 |
 | Sources registered | 867 (589 curated + 278 discovered) |
-| Sources that delivered proxies | 470 |
-| Candidates scraped | 1,740,540 |
-| Reachable on TCP | 12,954 |
+| Sources that delivered proxies | 513 |
+| Candidates scraped | 1,743,004 |
+| Reachable on TCP | 13,925 |
 | Validation rounds | 2 (first pass + 1 confirmation) |
-| Runtime | 293s |
+| Runtime | 207s |
 
 <!-- stats:end -->
 
@@ -115,7 +115,7 @@ is known to work.
 
 <!-- raw-stats:start -->
 
-Last scrape: `2026-12-20 23:33:06 UTC` - **no validation**, published as scraped
+Last scrape: `2026-12-21 02:38:19 UTC` - **no validation**, published as scraped
 
 | Metric | Value |
 | --- | --- |
@@ -126,12 +126,12 @@ Last scrape: `2026-12-20 23:33:06 UTC` - **no validation**, published as scraped
 | SOCKS5 | 10,000 |
 | Protocol not stated by any source | 0 |
 | Seen in more than one scrape run | 10,000 |
-| Sources registered | 862 (589 curated + 273 discovered) |
-| Sources that delivered proxies | 512 |
-| Candidates scraped this run | 1,583,191 |
+| Sources registered | 867 (589 curated + 278 discovered) |
+| Sources that delivered proxies | 412 |
+| Candidates scraped this run | 1,724,544 |
 | Raw pool size (accumulated) | 250,000 |
 | Raw pool TTL | 6.0 h |
-| Scrape time | 44s |
+| Scrape time | 65s |
 
 <!-- raw-stats:end -->
 
@@ -474,6 +474,6 @@ Released under the [MIT License](LICENSE).
 
 Community channel: https://whatsapp.com/channel/0029VbC6a5C7oQhUeajM3q1i
 
-Script by Gametturxux. Automated build refreshed at 2026-12-20 23:59:46 UTC.
+Script by Gametturxux. Automated build refreshed at 2026-12-21 02:56:03 UTC.
 
 <!-- footer:end -->
