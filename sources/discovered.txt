@@ -4540,3 +4540,5 @@ mixed ProxyHatCom/free-proxy-list/main/proxies/all.txt
 # @ dpitools/Warpnest 2026-12-22
 # @ dpitools/Sni-Spoofing 2026-12-22
 # @ dpitools/MedoFront-VPN 2026-12-22
+# @ JoaoOtavioS/proxy-list 2026-12-22
+# @ dpitools/MedoVPN-Bridge 2026-12-22
