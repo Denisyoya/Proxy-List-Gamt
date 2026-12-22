@@ -4469,9 +4469,6 @@ socks4 hisigma/proxy-generator/main/resultados/socks4.txt
 socks5 hisigma/proxy-generator/main/resultados/socks5.txt
 # @ apdesch/remove-silence 2026-12-03
 # @ battleace12-collab/free-proxy-sources 2026-12-04
-http battleace12-collab/free-proxy-sources/main/by-protocol/http.txt
-socks4 battleace12-collab/free-proxy-sources/main/by-protocol/socks4.txt
-socks5 battleace12-collab/free-proxy-sources/main/by-protocol/socks5.txt
 mixed battleace12-collab/free-proxy-sources/main/ping-proxies.txt
 mixed battleace12-collab/free-proxy-sources/main/proxies.txt
 # @ Rostislaw111/proxy-cleaner-extractor 2026-11-30
@@ -4542,3 +4539,4 @@ mixed ProxyHatCom/free-proxy-list/main/proxies/all.txt
 # @ dpitools/MedoFront-VPN 2026-12-22
 # @ JoaoOtavioS/proxy-list 2026-12-22
 # @ dpitools/MedoVPN-Bridge 2026-12-22
+# @ LeMetadatarr/anon_requests 2026-12-22
