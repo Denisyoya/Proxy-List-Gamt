@@ -4536,3 +4536,7 @@ http ProxyHatCom/free-proxy-list/main/proxies/https.txt
 socks4 ProxyHatCom/free-proxy-list/main/proxies/socks4.txt
 socks5 ProxyHatCom/free-proxy-list/main/proxies/socks5.txt
 mixed ProxyHatCom/free-proxy-list/main/proxies/all.txt
+# @ kubaam/Proxy-Checker-and-Generator 2026-12-22
+# @ dpitools/Warpnest 2026-12-22
+# @ dpitools/Sni-Spoofing 2026-12-22
+# @ dpitools/MedoFront-VPN 2026-12-22
