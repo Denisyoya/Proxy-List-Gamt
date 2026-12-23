@@ -1399,8 +1399,6 @@ mixed 7and1/free-proxy-list/main/proxies/all/data.txt
 # @ 3tel/proxy-rules 2026-10-07
 # @ 398001/ProxysList 2026-10-07
 http 398001/ProxysList/main/http_working.txt
-socks4 398001/ProxysList/main/socks4_working.txt
-socks5 398001/ProxysList/main/socks5_working.txt
 mixed 398001/ProxysList/main/all_working.txt
 # @ 2982136527/free-proxy-sub 2026-10-07
 # @ 2951461586/2951461586 2026-10-07
@@ -4540,3 +4538,5 @@ mixed ProxyHatCom/free-proxy-list/main/proxies/all.txt
 # @ JoaoOtavioS/proxy-list 2026-12-22
 # @ dpitools/MedoVPN-Bridge 2026-12-22
 # @ LeMetadatarr/anon_requests 2026-12-22
+# @ TitanGuard132/webshare-mcp-ai-agent-starter 2026-12-22
+# @ Eduartang/hyperbrowser 2026-12-23
