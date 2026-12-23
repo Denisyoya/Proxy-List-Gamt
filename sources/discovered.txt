@@ -1398,7 +1398,6 @@ mixed 7and1/free-proxy-list/main/proxies/all/data.txt
 # @ 600888/dlt698 2026-10-07
 # @ 3tel/proxy-rules 2026-10-07
 # @ 398001/ProxysList 2026-10-07
-http 398001/ProxysList/main/http_working.txt
 mixed 398001/ProxysList/main/all_working.txt
 # @ 2982136527/free-proxy-sub 2026-10-07
 # @ 2951461586/2951461586 2026-10-07
