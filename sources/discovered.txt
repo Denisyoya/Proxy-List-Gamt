@@ -1170,7 +1170,6 @@ mixed ProxyScrape/free-proxy-list/main/proxies/all/data.txt
 # @ Ogurijay/UtilityLab 2026-10-07
 # @ Notsfsssf/pixez-flutter 2026-10-07
 # @ NotoriusP/ourogate-proxies 2026-10-07
-mixed NotoriusP/ourogate-proxies/main/proxies_public.json
 # @ Nay-1/dsh-session-menu-delete 2026-10-07
 # @ NathanEvans1221/voice-activated-assistant.py 2026-10-07
 # @ NIyueeE/ds-free-api 2026-10-07
@@ -4541,3 +4540,10 @@ mixed ProxyHatCom/free-proxy-list/main/proxies/all.txt
 # @ Eduartang/hyperbrowser 2026-12-23
 # @ m-xim/proxia 2026-12-24
 # @ shinyorasu/Antidetect_MetasBrowser 2026-12-24
+# @ bond2bill/free-proxies 2026-12-24
+http bond2bill/free-proxies/main/http.txt
+http bond2bill/free-proxies/main/https.txt
+socks4 bond2bill/free-proxies/main/socks4.txt
+socks5 bond2bill/free-proxies/main/socks5.txt
+mixed bond2bill/free-proxies/main/proxies.txt
+# @ SoroushRoush/Proxy-Hunter 2026-12-24
