@@ -4539,3 +4539,5 @@ mixed ProxyHatCom/free-proxy-list/main/proxies/all.txt
 # @ LeMetadatarr/anon_requests 2026-12-22
 # @ TitanGuard132/webshare-mcp-ai-agent-starter 2026-12-22
 # @ Eduartang/hyperbrowser 2026-12-23
+# @ m-xim/proxia 2026-12-24
+# @ shinyorasu/Antidetect_MetasBrowser 2026-12-24
