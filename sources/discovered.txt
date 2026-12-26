@@ -4550,3 +4550,4 @@ mixed bond2bill/free-proxies/main/proxies.txt
 # @ FX-SIF4T/FXS_PROXY 2026-12-24
 # @ khalsatorrent-droid/Amaze-DLR 2026-12-25
 # @ jjurcys/proxy-doctor 2026-12-25
+# @ CarlosAndre147/mtg-proxy-mat 2026-12-26
