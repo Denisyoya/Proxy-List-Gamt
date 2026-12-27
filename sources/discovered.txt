@@ -4561,3 +4561,4 @@ mixed didsoft-ltd/free-proxy-list/main/proxies/free-proxy-list-protocol.txt
 mixed didsoft-ltd/free-proxy-list/main/proxies/free-proxy-list.txt
 # @ Bytedocks/proxy-format 2026-12-27
 # @ pim97/Antibot-Detector-Extension 2026-12-27
+# @ virtualsms-io/mcp-server 2026-12-26
