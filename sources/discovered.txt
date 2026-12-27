@@ -4551,3 +4551,4 @@ mixed bond2bill/free-proxies/main/proxies.txt
 # @ khalsatorrent-droid/Amaze-DLR 2026-12-25
 # @ jjurcys/proxy-doctor 2026-12-25
 # @ CarlosAndre147/mtg-proxy-mat 2026-12-26
+# @ GridSectorObserve/Free-VPN-Proxy-Multi-Server-SOCKS5-HTTP-Tunneling-Routing 2026-12-26
