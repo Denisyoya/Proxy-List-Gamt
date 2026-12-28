@@ -4563,3 +4563,10 @@ mixed didsoft-ltd/free-proxy-list/main/proxies/free-proxy-list.txt
 # @ pim97/Antibot-Detector-Extension 2026-12-27
 # @ virtualsms-io/mcp-server 2026-12-26
 # @ Err0r-v2/Artemis 2026-12-27
+# @ deproxy-io/free-proxy-list 2026-12-28
+http deproxy-io/free-proxy-list/main/proxies/http.txt
+socks4 deproxy-io/free-proxy-list/main/proxies/socks4.txt
+socks5 deproxy-io/free-proxy-list/main/proxies/socks5.txt
+mixed deproxy-io/free-proxy-list/main/proxies/all.txt
+# @ DataFastProxies/DataFastProxies 2026-12-28
+# @ omkarmusale0910/IntelliScraper 2026-12-28
