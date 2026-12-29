@@ -4565,3 +4565,4 @@ mixed deproxy-io/free-proxy-list/main/proxies/all.txt
 # @ DataFastProxies/DataFastProxies 2026-12-28
 # @ omkarmusale0910/IntelliScraper 2026-12-28
 # @ Akila-Widuruwan/Free-proxy-scraper 2026-12-29
+# @ peterldowns/localias 2026-12-29
