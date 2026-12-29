@@ -1177,11 +1177,6 @@ mixed ProxyScrape/free-proxy-list/main/proxies/all/data.txt
 # @ MrMarble/proxy-list 2026-10-07
 mixed MrMarble/proxy-list/main/all.txt
 # @ Moleway/Free-Proxy-List 2026-10-07
-http Moleway/Free-Proxy-List/main/http.txt
-http Moleway/Free-Proxy-List/main/https.txt
-socks4 Moleway/Free-Proxy-List/main/socks4.txt
-socks5 Moleway/Free-Proxy-List/main/socks5.txt
-mixed Moleway/Free-Proxy-List/main/all.txt
 # @ Mohammedcha/ProxRipper 2026-10-07
 http Mohammedcha/ProxRipper/main/full_proxies/http.txt
 http Mohammedcha/ProxRipper/main/full_proxies/https.txt
@@ -4517,7 +4512,6 @@ socks5 ETQWFD/free-proxy-list-zh/main/proxies/protocols/socks5/data.txt
 mixed ETQWFD/free-proxy-list-zh/main/proxies/all/data.txt
 # @ Darvazeh/darvazeh 2026-12-16
 # @ proxy-monster/proxy-data 2026-12-16
-mixed proxy-monster/proxy-data/main/crypto-proxy-payments.json
 # @ 076one/Proxy-Finder 2026-12-17
 # @ proxifly/free-https-proxies 2026-12-17
 # @ lundproxy/high-bandwidth-proxies 2026-12-18
@@ -4570,3 +4564,4 @@ socks5 deproxy-io/free-proxy-list/main/proxies/socks5.txt
 mixed deproxy-io/free-proxy-list/main/proxies/all.txt
 # @ DataFastProxies/DataFastProxies 2026-12-28
 # @ omkarmusale0910/IntelliScraper 2026-12-28
+# @ Akila-Widuruwan/Free-proxy-scraper 2026-12-29
