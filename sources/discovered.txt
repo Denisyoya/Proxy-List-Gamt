@@ -1294,7 +1294,6 @@ mixed Durgaa17/cf-sg-proxies/main/proxies_simple.txt
 # @ David98mo/plist 2026-10-07
 # @ DarkCreative1/proxiess 2026-10-07
 http DarkCreative1/proxiess/main/results/http.txt
-http DarkCreative1/proxiess/main/results/https.txt
 socks4 DarkCreative1/proxiess/main/results/socks4.txt
 # @ DDDMUC/dsh-rewind-pro 2026-10-07
 # @ Crawlora-org/FreeProxyAPI 2026-10-07
