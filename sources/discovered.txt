@@ -4564,3 +4564,11 @@ mixed deproxy-io/free-proxy-list/main/proxies/all.txt
 # @ Akila-Widuruwan/Free-proxy-scraper 2026-12-29
 # @ peterldowns/localias 2026-12-29
 # @ Snupkindeker/proxy-tester 2026-12-30
+# @ battleace12-collab/free-proxy-list 2026-12-30
+http battleace12-collab/free-proxy-list/main/by-protocol/http.txt
+socks4 battleace12-collab/free-proxy-list/main/by-protocol/socks4.txt
+socks5 battleace12-collab/free-proxy-list/main/by-protocol/socks5.txt
+mixed battleace12-collab/free-proxy-list/main/ping-proxies.txt
+mixed battleace12-collab/free-proxy-list/main/proxies.txt
+# @ PeakProxy/proxy-list 2026-12-30
+# @ AwaludinAR/Rexy 2026-12-30
