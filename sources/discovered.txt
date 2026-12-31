@@ -4571,3 +4571,4 @@ mixed battleace12-collab/free-proxy-list/main/ping-proxies.txt
 mixed battleace12-collab/free-proxy-list/main/proxies.txt
 # @ PeakProxy/proxy-list 2026-12-30
 # @ AwaludinAR/Rexy 2026-12-30
+# @ xc111cd/proxy_checker 2026-12-31
