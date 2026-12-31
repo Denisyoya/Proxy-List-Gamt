@@ -30,25 +30,25 @@ expires on its own.
 
 <!-- stats:start -->
 
-Last run: `2026-12-30 21:13:23 UTC`
+Last run: `2026-12-31 01:44:26 UTC`
 
 | Metric | Value |
 | --- | --- |
-| Live proxies | **2,698** |
-| HTTP | 1,205 |
-| HTTPS (verified TLS tunnel) | 35 |
-| SOCKS4 | 488 |
-| SOCKS5 | 1,001 |
+| Live proxies | **4,129** |
+| HTTP | 2,328 |
+| HTTPS (verified TLS tunnel) | 38 |
+| SOCKS4 | 608 |
+| SOCKS5 | 1,191 |
 | Passed every check (stable) | 0 |
-| Median latency | 6868 ms |
-| Fastest | 215 ms |
-| Under 1 second | 201 |
-| Sources registered | 861 (589 curated + 272 discovered) |
-| Sources that delivered proxies | 521 |
-| Candidates scraped | 1,772,172 |
-| Reachable on TCP | 13,119 |
+| Median latency | 5876 ms |
+| Fastest | 225 ms |
+| Under 1 second | 346 |
+| Sources registered | 860 (589 curated + 271 discovered) |
+| Sources that delivered proxies | 496 |
+| Candidates scraped | 1,773,504 |
+| Reachable on TCP | 13,574 |
 | Validation rounds | 2 (first pass + 1 confirmation) |
-| Runtime | 238s |
+| Runtime | 217s |
 
 <!-- stats:end -->
 
@@ -115,7 +115,7 @@ is known to work.
 
 <!-- raw-stats:start -->
 
-Last scrape: `2026-12-30 15:31:06 UTC` - **no validation**, published as scraped
+Last scrape: `2026-12-30 21:40:08 UTC` - **no validation**, published as scraped
 
 | Metric | Value |
 | --- | --- |
@@ -126,12 +126,12 @@ Last scrape: `2026-12-30 15:31:06 UTC` - **no validation**, published as scraped
 | SOCKS5 | 10,000 |
 | Protocol not stated by any source | 0 |
 | Seen in more than one scrape run | 10,000 |
-| Sources registered | 856 (589 curated + 267 discovered) |
-| Sources that delivered proxies | 444 |
-| Candidates scraped this run | 1,765,722 |
+| Sources registered | 861 (589 curated + 272 discovered) |
+| Sources that delivered proxies | 475 |
+| Candidates scraped this run | 1,613,266 |
 | Raw pool size (accumulated) | 250,000 |
 | Raw pool TTL | 6.0 h |
-| Scrape time | 59s |
+| Scrape time | 89s |
 
 <!-- raw-stats:end -->
 
@@ -474,6 +474,6 @@ Released under the [MIT License](LICENSE).
 
 Community channel: https://whatsapp.com/channel/0029VbC6a5C7oQhUeajM3q1i
 
-Script by Gametturxux. Automated build refreshed at 2026-12-30 21:13:23 UTC.
+Script by Gametturxux. Automated build refreshed at 2026-12-31 01:44:26 UTC.
 
 <!-- footer:end -->

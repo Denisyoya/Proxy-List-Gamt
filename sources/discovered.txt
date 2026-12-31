@@ -967,7 +967,6 @@ mixed berkay-digital/Proxy-Scraper/main/proxies.txt
 # @ bear20252026/aegis-dual-platform 2026-10-07
 # @ b09901017/baobao-wellness-clinic-scheduler 2026-10-07
 # @ azestkingscrown/Free_Proxy_List 2026-10-07
-mixed azestkingscrown/Free_Proxy_List/main/working_proxies.txt
 # @ ayacyann/RigidBodySimulation 2026-10-07
 # @ awaqwq233-233/JUST-A-CODE-Proactive-AI 2026-10-07
 # @ atauenis/webone 2026-10-07
