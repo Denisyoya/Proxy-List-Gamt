@@ -4574,3 +4574,4 @@ mixed battleace12-collab/free-proxy-list/main/proxies.txt
 # @ xc111cd/proxy_checker 2026-12-31
 # @ xc111cd/xProxyChecker 2026-12-31
 mixed xc111cd/xProxyChecker/main/example-proxy-list.txt
+# @ chusnicolee-coder/proxy-pool-scraper 2027-01-01

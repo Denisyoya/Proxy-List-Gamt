@@ -30,25 +30,25 @@ expires on its own.
 
 <!-- stats:start -->
 
-Last run: `2027-01-01 02:47:35 UTC`
+Last run: `2027-01-01 10:19:41 UTC`
 
 | Metric | Value |
 | --- | --- |
-| Live proxies | **3,848** |
-| HTTP | 2,058 |
-| HTTPS (verified TLS tunnel) | 39 |
-| SOCKS4 | 606 |
-| SOCKS5 | 1,181 |
+| Live proxies | **3,487** |
+| HTTP | 1,594 |
+| HTTPS (verified TLS tunnel) | 34 |
+| SOCKS4 | 605 |
+| SOCKS5 | 1,286 |
 | Passed every check (stable) | 0 |
-| Median latency | 5867 ms |
-| Fastest | 283 ms |
-| Under 1 second | 421 |
+| Median latency | 6435 ms |
+| Fastest | 356 ms |
+| Under 1 second | 340 |
 | Sources registered | 861 (589 curated + 272 discovered) |
-| Sources that delivered proxies | 516 |
-| Candidates scraped | 1,768,931 |
-| Reachable on TCP | 13,143 |
+| Sources that delivered proxies | 539 |
+| Candidates scraped | 1,777,992 |
+| Reachable on TCP | 12,489 |
 | Validation rounds | 2 (first pass + 1 confirmation) |
-| Runtime | 226s |
+| Runtime | 252s |
 
 <!-- stats:end -->
 
@@ -115,7 +115,7 @@ is known to work.
 
 <!-- raw-stats:start -->
 
-Last scrape: `2026-12-31 22:46:43 UTC` - **no validation**, published as scraped
+Last scrape: `2027-01-01 03:20:53 UTC` - **no validation**, published as scraped
 
 | Metric | Value |
 | --- | --- |
@@ -126,12 +126,12 @@ Last scrape: `2026-12-31 22:46:43 UTC` - **no validation**, published as scraped
 | SOCKS5 | 10,000 |
 | Protocol not stated by any source | 0 |
 | Seen in more than one scrape run | 10,000 |
-| Sources registered | 860 (589 curated + 271 discovered) |
-| Sources that delivered proxies | 553 |
-| Candidates scraped this run | 1,776,349 |
+| Sources registered | 861 (589 curated + 272 discovered) |
+| Sources that delivered proxies | 552 |
+| Candidates scraped this run | 1,778,906 |
 | Raw pool size (accumulated) | 250,000 |
 | Raw pool TTL | 6.0 h |
-| Scrape time | 49s |
+| Scrape time | 44s |
 
 <!-- raw-stats:end -->
 
@@ -474,6 +474,6 @@ Released under the [MIT License](LICENSE).
 
 Community channel: https://whatsapp.com/channel/0029VbC6a5C7oQhUeajM3q1i
 
-Script by Gametturxux. Automated build refreshed at 2027-01-01 02:47:35 UTC.
+Script by Gametturxux. Automated build refreshed at 2027-01-01 10:19:41 UTC.
 
 <!-- footer:end -->
